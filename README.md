@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # THIS IS NOT MINE!
 ## Original RE3 was created by GTAModding
 <img src="https://github.com/NetheriteOfficial/re3/blob/master/res/images/logo_1024.png?raw=true" alt="re3 logo" width="200">
@@ -264,3 +265,7 @@ We don't feel like we're in a position to give this code a license.\
 The code should only be used for educational, documentation and modding purposes.\
 We do not encourage piracy or commercial use.\
 Please keep derivate work open source and give proper credit.
+=======
+# retrolligys3
+retrolligys3
+>>>>>>> 87863caae9bc06937892c13f86298694a91d17f5
